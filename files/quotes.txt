@@ -1,0 +1,3 @@
+Learning Python is fun.
+Practice every day.
+Small steps lead to big results.

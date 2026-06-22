@@ -1,0 +1,3 @@
+Today i learned about files.
+Python can read and write files.
+Today I learned file handling.
